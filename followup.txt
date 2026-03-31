@@ -1,0 +1,1 @@
+Hi Roberto, I built a working demo that covers the full WhatsApp API + AiSensy + Kommo integration scope you described — from campaign sending to pipeline tracking. I'd love to walk you through how I'd handle the WABA access recovery and get your system live.
